@@ -1,0 +1,12 @@
+﻿cmake_minimum_required(VERSION 3.10)
+project(allprac_lvl_2)
+
+add_subdirectory(sem_1_allprac_lvl_2_construct_1)
+add_subdirectory(sem_1_allprac_lvl_2_greedy_1)
+add_subdirectory(sem_1_allprac_lvl_2_math_1)
+add_subdirectory(sem_1_allprac_lvl_2_mix_1)
+add_subdirectory(sem_1_allprac_lvl_2_perebor_1)
+add_subdirectory(sem_1_allprac_lvl_2_realiz_1)
+add_subdirectory(sem_1_allprac_lvl_2_realiz_2)
+add_subdirectory(sem_1_allprac_lvl_2_stroki_1)
+add_subdirectory(sem_1_allprac_lvl_2_theorchisl_1)
